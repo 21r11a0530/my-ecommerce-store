@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f8f9fa"/>
+  <defs><linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#d4a96a"/><stop offset="100%" stop-color="#c49050"/></linearGradient></defs>
+  <!-- outer frame -->
+  <rect x="70" y="80" width="260" height="240" rx="3" fill="none" stroke="#c49050" stroke-width="10"/>
+  <!-- center dividers -->
+  <line x1="200" y1="80" x2="200" y2="320" stroke="#c49050" stroke-width="8"/>
+  <line x1="70" y1="200" x2="330" y2="200" stroke="#c49050" stroke-width="8"/>
+  <!-- shelf fill -->
+  <rect x="75" y="85" width="120" height="110" rx="2" fill="url(#wood)" opacity=".3"/>
+  <rect x="205" y="85" width="120" height="110" rx="2" fill="url(#wood)" opacity=".3"/>
+  <rect x="75" y="205" width="120" height="110" rx="2" fill="url(#wood)" opacity=".3"/>
+  <rect x="205" y="205" width="120" height="110" rx="2" fill="url(#wood)" opacity=".3"/>
+  <!-- decorative items in cells -->
+  <rect x="100" y="145" width="30" height="40" rx="3" fill="#6b8cba" opacity=".7"/>
+  <rect x="135" y="150" width="22" height="35" rx="3" fill="#5ba35b" opacity=".7"/>
+  <circle cx="265" cy="150" r="22" fill="#e8a030" opacity=".6"/>
+  <text x="200" y="360" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#888" font-weight="500">IKEA KALLAX Shelf</text>
+</svg>

@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f8f9fa"/>
+  <!-- frame bridge -->
+  <path d="M175 195 Q200 185 225 195" fill="none" stroke="#c8a84b" stroke-width="5" stroke-linecap="round"/>
+  <!-- left lens -->
+  <path d="M80 165 Q75 225 120 240 Q160 252 185 225 Q200 205 190 175 Q182 152 155 148 Q110 145 80 165Z" fill="rgba(139,180,75,0.25)" stroke="#c8a84b" stroke-width="4"/>
+  <!-- right lens -->
+  <path d="M320 165 Q325 225 280 240 Q240 252 215 225 Q200 205 210 175 Q218 152 245 148 Q290 145 320 165Z" fill="rgba(139,180,75,0.25)" stroke="#c8a84b" stroke-width="4"/>
+  <!-- left arm -->
+  <line x1="80" y1="170" x2="40" y2="175" stroke="#c8a84b" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- right arm -->
+  <line x1="320" y1="170" x2="360" y2="175" stroke="#c8a84b" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- lens shine -->
+  <path d="M100 170 Q115 162 130 168" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M270 170 Q285 162 300 168" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="200" y="320" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#888" font-weight="500">Ray-Ban Aviator Classic</text>
+</svg>

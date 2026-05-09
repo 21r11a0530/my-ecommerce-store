@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#E4F9F5"/>
+  <g opacity=".35">
+    <rect x="130" y="115" width="140" height="110" rx="10" fill="#11999E"/>
+    <circle cx="165" cy="148" r="20" fill="#30E3CA"/>
+    <polygon points="130,225 192,155 238,198 265,168 270,225" fill="#0d9e8f"/>
+  </g>
+  <text x="200" y="278" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" fill="#9ab5b2" font-weight="500" letter-spacing="0.3">No Image</text>
+</svg>

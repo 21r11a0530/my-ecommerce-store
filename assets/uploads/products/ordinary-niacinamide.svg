@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f8f9fa"/>
+  <!-- bottle body -->
+  <rect x="155" y="130" width="90" height="180" rx="6" fill="#f0f0f0" stroke="#ddd" stroke-width="1.5"/>
+  <!-- label -->
+  <rect x="160" y="155" width="80" height="120" rx="3" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <!-- brand name -->
+  <text x="200" y="178" text-anchor="middle" font-family="Arial" font-size="8" fill="#333" font-weight="700" letter-spacing="1">THE ORDINARY</text>
+  <line x1="165" y1="182" x2="235" y2="182" stroke="#333" stroke-width="0.8"/>
+  <text x="200" y="200" text-anchor="middle" font-family="Arial" font-size="9" fill="#333" font-weight="600">Niacinamide</text>
+  <text x="200" y="215" text-anchor="middle" font-family="Arial" font-size="9" fill="#333">10% + Zinc 1%</text>
+  <text x="200" y="248" text-anchor="middle" font-family="Arial" font-size="8" fill="#666">30 mL / 1 FL. OZ.</text>
+  <!-- cap -->
+  <rect x="170" y="110" width="60" height="24" rx="8" fill="#333"/>
+  <!-- dropper tip -->
+  <rect x="193" y="95" width="14" height="18" rx="7" fill="#555"/>
+  <text x="200" y="370" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#888" font-weight="500">The Ordinary Niacinamide</text>
+</svg>

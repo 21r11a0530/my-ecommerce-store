@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f8f9fa"/>
+  <defs><linearGradient id="tee" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a73e8"/><stop offset="100%" stop-color="#1558b0"/></linearGradient></defs>
+  <!-- t-shirt shape -->
+  <path d="M150 100 L120 140 L160 155 L160 310 L240 310 L240 155 L280 140 L250 100 Q225 115 200 115 Q175 115 150 100Z" fill="url(#tee)"/>
+  <!-- collar -->
+  <path d="M175 100 Q200 120 225 100" fill="none" stroke="#1558b0" stroke-width="3"/>
+  <!-- sleeve highlight -->
+  <path d="M120 140 L160 155" stroke="#1e82ff" stroke-width="2" opacity=".5"/>
+  <path d="M240 155 L280 140" stroke="#1e82ff" stroke-width="2" opacity=".5"/>
+  <!-- swoosh -->
+  <path d="M175 210 Q195 195 230 205 Q210 212 175 210Z" fill="#fff" opacity=".9"/>
+  <!-- Dri-FIT text -->
+  <text x="200" y="255" text-anchor="middle" font-family="Arial" font-size="10" fill="rgba(255,255,255,0.6)" font-weight="600">DRI-FIT</text>
+  <text x="200" y="360" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#888" font-weight="500">Nike Dri-FIT Running Tee</text>
+</svg>

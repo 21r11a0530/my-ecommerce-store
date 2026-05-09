@@ -1,0 +1,77 @@
+/* Admin Panel - Light Mode */
+.admin-body{background:var(--bg);min-height:100vh}
+.admin-sidebar{position:fixed;top:0;left:0;bottom:0;width:240px;background:#fff;border-right:1px solid var(--border);z-index:100;overflow-y:auto;transition:var(--transition);display:flex;flex-direction:column}
+.sidebar-header{padding:1rem 1.1rem;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);min-height:60px}
+.sidebar-logo{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.05rem;color:var(--text);text-decoration:none}
+.sidebar-logo img{width:24px;height:24px}
+.sidebar-close{display:none;background:none;border:none;color:var(--text2);cursor:pointer;padding:.2rem;border-radius:4px}
+.sidebar-close img{width:18px;height:18px;opacity:.6}
+.sidebar-nav{padding:.6rem;flex:1}
+.sidebar-section-label{font-size:.68rem;font-weight:700;color:var(--text3);text-transform:uppercase;letter-spacing:.8px;padding:.5rem .75rem .35rem;margin-top:.5rem}
+.sidebar-link{display:flex;align-items:center;gap:.65rem;padding:.6rem .875rem;color:var(--text2);border-radius:var(--radius-sm);font-size:.85rem;font-weight:500;transition:var(--transition);margin-bottom:.1rem;text-decoration:none}
+.sidebar-link img{width:17px;height:17px;opacity:.55;transition:var(--transition)}
+.sidebar-link:hover{background:var(--bg);color:var(--text)}
+.sidebar-link:hover img{opacity:.85}
+.sidebar-link.active{background:rgba(17,153,158,.1);color:var(--primary);font-weight:600}
+.sidebar-link.active img{opacity:1}
+.sidebar-divider{border:none;border-top:1px solid var(--border);margin:.6rem 0}
+.admin-main{margin-left:240px;min-height:100vh;display:flex;flex-direction:column}
+.admin-header{display:flex;align-items:center;justify-content:space-between;padding:.875rem 1.5rem;background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50;min-height:60px}
+.admin-menu-btn{display:none;background:none;border:none;cursor:pointer;padding:.3rem;border-radius:var(--radius-sm)}
+.admin-menu-btn img{width:20px;height:20px;opacity:.7}
+.admin-page-title{font-size:1.1rem;font-weight:700;color:var(--text)}
+.admin-header-right{display:flex;align-items:center;gap:.75rem}
+.admin-user{display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--text2)}
+.admin-user-avatar{width:28px;height:28px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700}
+.admin-content{padding:1.5rem;flex:1}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin-bottom:1.75rem}
+.stat-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;transition:var(--transition);display:flex;align-items:flex-start;gap:1rem}
+.stat-card:hover{box-shadow:var(--shadow-md);border-color:var(--primary)}
+.stat-icon-wrap{width:44px;height:44px;border-radius:var(--radius-sm);background:rgba(17,153,158,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.stat-icon-wrap img{width:22px;height:22px}
+.stat-body{flex:1}
+.stat-value{font-size:1.65rem;font-weight:800;color:var(--text);line-height:1}
+.stat-label{font-size:.8rem;color:var(--text3);margin-top:.25rem}
+.stat-change{font-size:.75rem;margin-top:.4rem;font-weight:600}
+.stat-change.up{color:var(--success)}.stat-change.down{color:var(--danger)}
+.admin-actions{display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem;flex-wrap:wrap;gap:.75rem}
+.admin-actions h2{font-size:1.05rem;font-weight:700;color:var(--text)}
+.chart-container{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;margin-bottom:1.5rem}
+.chart-title{font-size:.95rem;font-weight:700;color:var(--text);margin-bottom:1.25rem}
+.bar-chart{display:flex;align-items:flex-end;gap:.625rem;height:180px;padding-top:1rem}
+.bar-group{flex:1;display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.bar{width:100%;max-width:44px;background:var(--primary);border-radius:4px 4px 0 0;min-height:4px;transition:var(--transition);opacity:.85}
+.bar:hover{opacity:1}
+.bar-label{font-size:.68rem;color:var(--text3);text-align:center}
+.bar-value{font-size:.72rem;color:var(--text2);font-weight:600}
+.admin-form{max-width:780px}
+.admin-form .card{margin-bottom:1.25rem;padding:1.25rem}
+.form-header{font-size:.95rem;font-weight:700;color:var(--text);margin-bottom:1rem;padding-bottom:.75rem;border-bottom:1px solid var(--border)}
+.toggle{position:relative;width:42px;height:22px;display:inline-block}
+.toggle input{opacity:0;width:0;height:0}
+.toggle-slider{position:absolute;inset:0;background:var(--border);border-radius:22px;cursor:pointer;transition:var(--transition)}
+.toggle-slider::before{content:"";position:absolute;width:16px;height:16px;left:3px;bottom:3px;background:#fff;border-radius:50%;transition:var(--transition);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.toggle input:checked+.toggle-slider{background:var(--primary)}
+.toggle input:checked+.toggle-slider::before{transform:translateX(20px)}
+/* ── Product Image Upload Zone ──────────────────────────────
+   Used in admin/add-product.php and admin/edit-product.php
+   The zone shows a placeholder or live preview before upload.
+   After save, the filename is stored in DB and displayed via
+   getProductImage() in functions/product.php
+─────────────────────────────────────────────────────────── */
+.img-preview{
+    width:100%;min-height:200px;border-radius:var(--radius);
+    background:var(--bg);border:2px dashed var(--border);
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;cursor:pointer;transition:var(--transition);
+    flex-direction:column;padding:.5rem;
+}
+.img-preview:hover{border-color:var(--primary);background:rgba(17,153,158,.04)}
+.img-preview img{max-width:100%;max-height:190px;object-fit:contain;border-radius:6px}
+.img-preview-placeholder{display:flex;flex-direction:column;align-items:center;gap:.5rem;color:var(--text3);font-size:.82rem;padding:1.5rem 0;text-align:center}
+.img-preview-placeholder img{width:36px;height:36px;opacity:.4}
+.table-actions{display:flex;gap:.35rem;align-items:center}
+.admin-search-bar{display:flex;gap:.75rem;align-items:center;margin-bottom:1.25rem}
+.admin-search-bar .form-control{max-width:280px}
+@media(max-width:768px){.admin-sidebar{transform:translateX(-100%)}.admin-sidebar.open{transform:translateX(0)}.sidebar-close{display:flex}.admin-main{margin-left:0}.admin-menu-btn{display:flex}.admin-content{padding:1rem}.stats-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.stats-grid{grid-template-columns:1fr}.admin-header{padding:.75rem 1rem}}

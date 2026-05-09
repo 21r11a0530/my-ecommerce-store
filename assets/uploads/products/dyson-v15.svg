@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f8f9fa"/>
+  <!-- stick -->
+  <rect x="193" y="80" width="14" height="200" rx="7" fill="#c0392b"/>
+  <!-- handle -->
+  <path d="M185 80 Q200 60 215 80 L215 105 Q200 115 185 105Z" fill="#222" rx="4"/>
+  <!-- motor unit -->
+  <ellipse cx="200" cy="290" rx="35" ry="25" fill="#c0392b"/>
+  <ellipse cx="200" cy="283" rx="28" ry="18" fill="#e74c3c"/>
+  <!-- brush head -->
+  <rect x="140" y="310" width="120" height="22" rx="8" fill="#333"/>
+  <rect x="145" y="325" width="110" height="6" rx="3" fill="#555"/>
+  <!-- cyclone detail -->
+  <ellipse cx="200" cy="290" rx="15" ry="10" fill="#922b21"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#888" font-weight="500">Dyson V15 Detect</text>
+</svg>

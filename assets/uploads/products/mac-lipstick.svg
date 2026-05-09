@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f8f9fa"/>
+  <defs><linearGradient id="lip" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#cc1122"/><stop offset="100%" stop-color="#8b0000"/></linearGradient>
+  <linearGradient id="tube" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#888"/><stop offset="50%" stop-color="#ccc"/><stop offset="100%" stop-color="#888"/></linearGradient></defs>
+  <!-- cap -->
+  <rect x="175" y="75" width="50" height="130" rx="8" fill="url(#tube)"/>
+  <rect x="178" y="78" width="44" height="124" rx="6" fill="#222"/>
+  <!-- MAC label -->
+  <text x="200" y="148" text-anchor="middle" font-family="Arial" font-size="10" fill="#fff" font-weight="700" letter-spacing="2">M·A·C</text>
+  <!-- bullet -->
+  <rect x="183" y="205" width="34" height="80" rx="4" fill="url(#lip)"/>
+  <ellipse cx="200" cy="205" rx="17" ry="8" fill="#cc1122"/>
+  <!-- angled tip -->
+  <path d="M183 205 Q200 185 217 205Z" fill="#aa0011"/>
+  <!-- tube bottom -->
+  <rect x="175" y="280" width="50" height="45" rx="8" fill="url(#tube)"/>
+  <text x="200" y="370" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#888" font-weight="500">MAC Ruby Woo Lipstick</text>
+</svg>

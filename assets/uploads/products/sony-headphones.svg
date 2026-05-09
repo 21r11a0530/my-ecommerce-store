@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#f8f9fa"/>
+  <!-- headband arc -->
+  <path d="M120 200 Q200 80 280 200" fill="none" stroke="#1a1a1a" stroke-width="18" stroke-linecap="round"/>
+  <!-- left cup -->
+  <ellipse cx="120" cy="210" rx="38" ry="48" fill="#222"/>
+  <ellipse cx="120" cy="210" rx="28" ry="36" fill="#333"/>
+  <ellipse cx="120" cy="210" rx="16" ry="22" fill="#444"/>
+  <!-- right cup -->
+  <ellipse cx="280" cy="210" rx="38" ry="48" fill="#222"/>
+  <ellipse cx="280" cy="210" rx="28" ry="36" fill="#333"/>
+  <ellipse cx="280" cy="210" rx="16" ry="22" fill="#444"/>
+  <!-- cushions -->
+  <ellipse cx="120" cy="218" rx="32" ry="20" fill="#555" opacity=".5"/>
+  <ellipse cx="280" cy="218" rx="32" ry="20" fill="#555" opacity=".5"/>
+  <!-- brand text -->
+  <text x="200" y="320" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13" fill="#888" font-weight="500">Sony WH-1000XM5</text>
+</svg>
